@@ -1,5 +1,5 @@
 // Isi dua baris ini dari Supabase: Project Settings > API
 window.APP_CONFIG={
-  url:'ISI_PROJECT_URL',
-  anon:'ISI_ANON_PUBLIC_KEY'
+  url:'https://vnljvvhhhuqfqbowuxvq.supabase.co'
+  anon:'sb_publishable_nmKEBi4jNTOwMCqb38DPHQ_r7ls4J-C'
 };
